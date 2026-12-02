@@ -2,6 +2,10 @@
 
 A workplace application for a transit service controller: monitor predicted timetable deviations and reported occupancy, inspect a trip, assign a review, record decisions and export an audited shift log. It uses actual MBTA GTFS-realtime feeds matched to the published static timetable.
 
+![Transit control workspace](evidence/desktop.png)
+
+[Verified deployment run](https://github.com/AlDSChriSOB/Transit-Service-Control-Desk/actions/runs/46811262559): 11 PostgreSQL tests, desktop/mobile browser workflow, exports and restart persistence passed. A separate actual provider-refresh integration receipt is in `evidence/live-refresh.json`. `VERIFICATION.json` identifies the tested application commit.
+
 ## Run
 
 ```bash

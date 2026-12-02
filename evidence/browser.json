@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "source_age_visible": true,
+  "real_trip_drilldown": true,
+  "occupancy_and_unknown_values": true,
+  "assigned_review_resolved_workflow": true,
+  "frozen_case_evidence": true,
+  "audited_exports": true,
+  "desktop_and_mobile": true,
+  "browser_errors": []
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "real_stop_predictions": 15269,
+  "reported_occupancy_vehicles": 211,
+  "idempotent_ingestion": true,
+  "authentication": true,
+  "persistence_after_restart": false
+}
