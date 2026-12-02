@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "integration": "Actual official network feed refresh through application endpoint",
+  "previous_source_timestamp": 1796185356,
+  "new_source_timestamp": 1796185983,
+  "events": 14962,
+  "schedule_matches": 14907,
+  "reported_occupancy_vehicles": 205,
+  "snapshots_preserved": 2
+}
